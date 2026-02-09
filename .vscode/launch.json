@@ -1,0 +1,44 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": ".NET: Launch AdminPortal.API",
+            "type": "coreclr",
+            "request": "launch",
+            "program": "${workspaceFolder}/AdminPortal.API/bin/Debug/net10.0/AdminPortal.API.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/AdminPortal.API",
+            "stopAtEntry": false,
+            "console": "internalConsole",
+            "internalConsoleOptions": "neverOpen",
+            "serverReadyAction": {
+                "pattern": "\\bNow listening on:\\s+(https?://\\S+)",
+                "uriFormat": "$1",
+                "action": "openExternally"
+            }
+        },
+        {
+            "name": ".NET: Attach to AdminPortal.API",
+            "type": "coreclr",
+            "request": "attach",
+            "processId": "${command:pickProcess}",
+            "console": "internalConsole"
+        },
+        {
+            "name": ".NET: Build & Debug",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-api",
+            "program": "${workspaceFolder}/AdminPortal.API/bin/Debug/net10.0/AdminPortal.API.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/AdminPortal.API",
+            "stopAtEntry": false,
+            "console": "internalConsole",
+            "serverReadyAction": {
+                "pattern": "\\bNow listening on:\\s+(https?://\\S+)",
+                "uriFormat": "$1",
+                "action": "openExternally"
+            }
+        }
+    ]
+}

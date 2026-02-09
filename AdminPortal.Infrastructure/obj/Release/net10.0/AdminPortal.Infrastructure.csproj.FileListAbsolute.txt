@@ -1,0 +1,17 @@
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\bin\Release\net10.0\AdminPortal.Infrastructure.deps.json
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\bin\Release\net10.0\AdminPortal.Infrastructure.runtimeconfig.json
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\bin\Release\net10.0\AdminPortal.Infrastructure.dll
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\bin\Release\net10.0\AdminPortal.Infrastructure.pdb
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\bin\Release\net10.0\AdminPortal.Core.dll
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\bin\Release\net10.0\AdminPortal.Core.pdb
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\obj\Release\net10.0\AdminPortal.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\obj\Release\net10.0\AdminPortal.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\obj\Release\net10.0\AdminPortal.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\obj\Release\net10.0\AdminPortal.Infrastructure.AssemblyInfo.cs
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\obj\Release\net10.0\AdminPortal.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\obj\Release\net10.0\AdminPor.2E30483E.Up2Date
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\obj\Release\net10.0\AdminPortal.Infrastructure.dll
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\obj\Release\net10.0\refint\AdminPortal.Infrastructure.dll
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\obj\Release\net10.0\AdminPortal.Infrastructure.pdb
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\obj\Release\net10.0\AdminPortal.Infrastructure.genruntimeconfig.cache
+C:\Users\HomePC\Desktop\ALL FOLDER\Admin Portal\AdminPortal.Infrastructure\obj\Release\net10.0\ref\AdminPortal.Infrastructure.dll
